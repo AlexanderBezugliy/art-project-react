@@ -1,0 +1,83 @@
+.popular {
+    margin: 142px 0;
+}
+
+.popular-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.popular-view-wrap {
+    display: flex;
+    padding-top: 100px;
+
+    margin-left: -100px;
+}
+
+.popular-left {
+    flex: 1;
+    background: #262627;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.popular-left-descr {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 1px;
+    color: #E5E5E5;
+    padding-top: 20px;
+}
+
+.popular-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popular-right-title {
+    font-family: "Paytone One";
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 64px;
+    letter-spacing: 1px;
+}
+
+.popular-cards-wrapper {
+    background: #262627;
+}
+
+.popular-cards {
+    display: flex;
+    justify-content: space-between;
+    padding: 160px 0;
+}
+
+.popular-card {
+    position: relative;
+
+    h4 {
+        margin: 50px 0 31px;
+        font-family: "Paytone One";
+        font-weight: 400;
+        font-size: 32px;
+        line-height: 44px;
+        letter-spacing: 1px;
+    }
+}
+
+.popular-card-img {
+    position: absolute;
+    top: 145px;
+    left: 140px;
+}
+
+.popular-card-descr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

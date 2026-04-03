@@ -1,0 +1,55 @@
+.hero {
+    position: relative;
+    height: 688px;
+    overflow: hidden;
+    padding-top: 130px;
+}
+.hero-wrapper img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 688px;
+    width: auto;
+
+    z-index: -2;
+}
+.hero-wrapper::before {
+    content: "";
+    position: absolute;
+
+    bottom: 0px;
+    right: 651px;
+
+    background-color: #0d0d0e;
+    width: 144px;
+    height: 332px;
+    z-index: -1;
+}
+.hero-left {
+    position: relative;
+    max-width: 658px;
+}
+.hero-left h1 {
+    font-family: "Paytone One";
+    font-size: 84px;
+    line-height: 100px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+.hero-left p {
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 1px;
+    color: #e5e5e5;
+    margin-bottom: 100px;
+}
+.hero-left img {
+    position: absolute;
+    bottom: -95px;
+    right: -149px;
+}
+.hero-watch {
+    background: #262627;
+    width: 45vw;
+    height: 120px;
+}

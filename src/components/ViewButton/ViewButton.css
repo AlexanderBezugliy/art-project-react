@@ -1,0 +1,9 @@
+.view-wrapper p {
+    font-family: "Paytone One";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    text-align: right;
+    color: #D400B3;
+}

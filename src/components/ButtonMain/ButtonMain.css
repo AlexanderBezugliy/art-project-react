@@ -1,0 +1,12 @@
+.btn {
+    font-family: "Paytone One";
+    display: flex;
+    align-items: center;
+    height: 40px;
+    background: #D400B3;
+    padding: 10px 30px;
+    border: none;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+}

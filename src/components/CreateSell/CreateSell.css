@@ -1,0 +1,56 @@
+.create-sell {
+    margin: 175px 0;
+
+        h2 {
+            font-family: "Paytone One";
+            font-weight: 400;
+            font-size: 52px;
+            line-height: 64px;
+            letter-spacing: 1px;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+}
+
+.create-sell-content {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.create-sell-content--inner {
+    position: relative;
+    background: #262627;
+    width: 392px;
+    height: 275px;
+    padding: 37px 0px 58px 17px;
+    border: 1px solid #858586;
+
+    h4 {
+        font-family: "Paytone One";
+        font-weight: 400;
+        font-size: 23px;
+        line-height: 32px;
+        letter-spacing: 1px;
+        padding: 15px 0 12px 0;
+    }
+    p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 1px;
+        color: #E5E5E5;
+    }
+}
+
+.border {
+    position: absolute;
+    right: -19px;
+    top: 43px;
+    width: 125px;
+    height: 1px;
+    background: #858586;
+    transform: rotate(45deg);
+}
+
+
